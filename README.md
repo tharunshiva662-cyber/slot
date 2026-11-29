@@ -55,7 +55,7 @@ Execute the program using runserver command.
         <tr>
             <th bgcolor="yellow">TUESDAY  </th>
             <td>FREE SLOT </td>
-            <td>SOFTWARE ENGINEERING</td>
+            <td>STATISTICS</td>
             <td>ENGLISH   </td>
             <td>FREE SLOT </td>
          </tr> 
@@ -68,21 +68,21 @@ Execute the program using runserver command.
          </tr> 
          <tr>
             <th bgcolor="yellow">THURSDAY  </th>
-            <td>CYBER LAW </td>
-            <td>SOFTWARE ENGINEERING</td>
+            <td>MACHINE   </td>
+            <td>STATISTICS</td>
             <td>ENGLISH   </td>
             <td>FREE SLOT </td>
          </tr>
           <tr>
             <th bgcolor="yellow">FRIDAY    </th>
-            <td>CYBER LAW</td>
+            <td>MACHINE   </td>
             <td>PYTHON    </td>
             <td>C PROGRAM  </td>
             <td>FREE SLOT </td>
          </tr>
          <tr>
             <th bgcolor="yellow">SATURDAY  </th>
-            <td>SOFTWARE ENGINEERING</td>
+            <td>STATISTICS</td>
             <td>C PROGRAM  </td>
             <td>FREE SLOT </td>
             <td>WEB  APP  </td>
@@ -108,7 +108,7 @@ Execute the program using runserver command.
           <tr>
              <th>3.</th>
              <td>4I3-1</td>
-             <td>CYBER LAW AND COMPLIANCE</td>
+             <td>INTRODUCTION TO MACHINE LEARNING  </td>
           </tr> 
           <tr>
              <th>4.</th>
@@ -118,7 +118,7 @@ Execute the program using runserver command.
            <tr>
              <th>5.</th>
              <td>4M3-1</td>
-             <td>SOFTWARE ENGINEERING</td>
+             <td>STATISTICS AND NUMERICALS METHODS  </td>
           </tr>
           <tr>
              <th>6.</th>
